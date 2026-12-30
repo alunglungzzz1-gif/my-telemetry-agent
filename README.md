@@ -1,0 +1,2 @@
+# my-telemetry-agent
+perfect
