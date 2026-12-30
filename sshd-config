@@ -1,0 +1,5 @@
+Banner none
+PermitRootLogin no
+AllowUsers agent
+PasswordAuth yes
+PubkeyAuth yes
